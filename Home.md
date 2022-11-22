@@ -10,3 +10,9 @@ https://nrslib.com/
 
 Clean Architecture
 https://gist.github.com/mpppk/609d592f25cab9312654b39f1b357c60
+
+Swagger
+Code -> Docs
+https://github.com/swaggo/swag
+Docs -> Code
+https://github.com/go-swagger/go-swagger
