@@ -12,7 +12,10 @@ https://codex.wordpress.org/Database_Description
 ## Design
 I do love this blog design (just for reference)
 https://nrslib.com/
+
 https://codesandbox.io/s/lx2h8
+
+https://yoichiochiai.com/
 
 ## Architecture
 Clean Architecture
